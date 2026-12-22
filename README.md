@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=Nainik%20Mehta&fontColor=58a6ff&fontSize=60&fontAlign=50&fontAlignY=55&animation=fadeIn" alt="Nainik Mehta" width="100%" />
+# Nainik Mehta
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Senior+Full+Stack+Engineer;AI+Solutions+%26+Agents;Founder+%40+SlayArcade+%26+AskAStudent;React+Guild+Lead+%40+York+IE" alt="Senior Full Stack Engineer · AI Solutions · Founder" />
 
@@ -29,70 +29,46 @@
 
 ## 📌 About Me
 
-6+ years building clean, reliable software, from MERN apps to AI-driven systems. I like complex requirements, small aligned teams, and shipping work that exceeds what the client asked for on performance, usability and stability.
+**Nainik Mehta is a Senior Full Stack Engineer and AI solutions builder based in Surat, India.** He is founder of [SlayArcade](https://slayarcade.com), co-founder and lead tech of [AskAStudent](https://askastudent.net), and React guild lead at [York IE](https://york.ie).
 
-- 🧭 **Now:** Senior Engineer (L1) and **React Guild coordinator** at [York IE](https://york.ie)
-- 🚀 **Building:** [**SlayArcade**](https://slayarcade.com) (founder) and [**AskAStudent**](https://askastudent.net) (co-founder & lead tech)
-- 🤖 **Exploring:** Claude, MCP, AI agents, RAG and voice AI with Vapi
+I have 6+ years of building clean, reliable software, from MERN apps to AI-driven systems. I like complex requirements, small aligned teams, and shipping work that exceeds what the client asked for on performance, usability and stability.
+
+- 🧭 **Now:** Senior Engineer (L1) and React guild coordinator at York IE
+- 🎬 **Building:** short-form video tooling in TypeScript ([viral-short-reels](https://github.com/Nainik2509/viral-short-reels), [short-videos-clips](https://github.com/Nainik2509/short-videos-clips))
+- 🤖 **Exploring:** Claude, MCP, AI agents, RAG and voice AI with Vapi, plus the *Claude Certified Architect: Foundations* material
 - 🤝 **Open to:** founders, CEOs and engineering leaders with challenging full stack or AI-driven projects
-
----
-
-## 🛰️ Currently
-
-| When | What |
-| :-- | :-- |
-| **Nov 2026** | Leading the React guild at York IE; running SlayArcade and AskAStudent alongside |
-| **Nov 2026** | Building short-form video tooling in TypeScript ([viral-short-reels](https://github.com/Nainik2509/viral-short-reels), [short-videos-clips](https://github.com/Nainik2509/short-videos-clips)) |
-| **2026** | Studying the *Claude Certified Architect: Foundations* material; shipping AI agents and automations |
 
 ---
 
 ## 🚀 Ventures & Work
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### 🎮 SlayArcade: free browser games
 
-### 🎮 SlayArcade
 **Founder** · [slayarcade.com](https://slayarcade.com)
 
-70+ original browser games: arcade, puzzle, word, card and party. No download, no sign-up.
+SlayArcade has 80+ original arcade, puzzle, word and party games for phone or desktop, with no download and no sign-up. It includes daily puzzles and streaks, weekly leaderboards, an installable PWA with offline play, and automated tests for rules and scoring.
 
-Daily puzzles and streaks, weekly leaderboards, installable PWA with offline play, and automated tests for rules and scoring.
+<a href="https://slayarcade.com"><img src="assets/slayarcade.jpg" alt="SlayArcade home page: featured free browser games and the weekly top 10" width="100%" /></a>
 
-</td>
-<td width="33%" valign="top">
+### 🎓 AskAStudent: talk to real university students
 
-### 🎓 AskAStudent
 **Co-Founder & Lead Tech** · [askastudent.net](https://askastudent.net)
 
-Peer-to-peer platform linking prospective students with current students at their dream universities, over video, voice and chat.
+AskAStudent is a peer-to-peer platform that links prospective students with current students at their target universities over video, voice and chat. **10K+** students · **400+** advisors · **300+** universities.
 
-**10K+** students assisted · **400+** advisors · **300+** universities.
+<a href="https://askastudent.net"><img src="assets/askastudent.jpg" alt="Ask A Student home page: discover university life by chatting with real students" width="100%" /></a>
 
-</td>
-<td width="33%" valign="top">
+### 🏢 York IE: investment and operating firm
 
-### 🏢 York IE
 **Senior Engineer L1** · [york.ie](https://york.ie)
 
-Investment and operating firm that builds and backs software companies.
+York IE builds and backs technology companies. I lead the **React guild**: standards, mentoring, workshops and hackathons. Before that I shipped React and AWS Amplify apps (2022–24).
 
-Lead the **React guild**: standards, mentoring, workshops and hackathons. Previously shipped React + AWS Amplify apps (2022–24).
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://slayarcade.com"><img src="https://slayarcade.com/opengraph-image" alt="SlayArcade home page preview" width="49%" /></a>
-  <a href="https://askastudent.net"><img src="https://askastudent.net/public/logo.png" alt="AskAStudent logo" width="20%" /></a>
-</p>
+<a href="https://york.ie"><img src="assets/york-ie.jpg" alt="York IE home page: powering the software and AI journey through services" width="100%" /></a>
 
 ---
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=nainik2509&theme=github-dark&mode=dark" alt="GitHub stats" width="49%" />
@@ -103,29 +79,10 @@ Lead the **React guild**: standards, mentoring, workshops and hackathons. Previo
   <img src="https://www.gitskins.com/api/section/stack?username=nainik2509&theme=github-dark&mode=dark" alt="Language stack" width="100%" />
 </p>
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Nainik2509&show_icons=true&hide_border=true&theme=default&count_private=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=Nainik2509&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nainik2509&layout=compact&hide_border=true&theme=default" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nainik2509&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" width="49%" />
-  </picture>
-</p>
-
 ### 🗓️ Contributions in the Last Year
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=nainik2509&theme=github-dark&mode=dark" alt="Contributions in the last year" width="100%" />
-</p>
-
-### ⚡ Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nainik2509&bg_color=0d1117&color=58a6ff&line=1d4ed8&point=ffffff&area=true&area_color=1d4ed8&hide_border=true" alt="Contribution activity graph" width="100%" />
 </p>
 
 ---
@@ -187,6 +144,26 @@ Lead the **React guild**: standards, mentoring, workshops and hackathons. Previo
 <!-- LATEST-REPOS:END -->
 
 <sub>Refreshed automatically every day by a GitHub Action.</sub>
+
+---
+
+## ❓ FAQ
+
+### Who is Nainik Mehta?
+
+Nainik Mehta (GitHub: Nainik2509) is a Senior Full Stack Engineer in Surat, India, with 6+ years of experience in MERN apps and AI-driven systems.
+
+### What has Nainik Mehta built?
+
+Nainik founded SlayArcade, a free browser games site, and co-founded AskAStudent, a platform for talking to current university students.
+
+### What technologies does Nainik Mehta work with?
+
+React, Next.js, TypeScript and Node.js, with MongoDB, PostgreSQL, AWS and Docker. On the AI side: Claude, MCP, AI agents, RAG and Vapi.
+
+### How can I contact Nainik Mehta?
+
+Send a message on [LinkedIn](https://www.linkedin.com/in/nainikmehta) or [X](https://twitter.com/Nainik2509).
 
 ---
 
